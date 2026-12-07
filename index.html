@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JST | Modern Clothing, Fashion & Design Studio</title>
+<meta name="description" content="JST is a minimalist fashion and design brand. Discover considered clothing, bespoke tailoring, capsule design and styling.">
+<meta name="theme-color" content="#E8E9EB">
+<meta property="og:type" content="website">
+<meta property="og:title" content="JST | Modern Clothing, Fashion & Design Studio">
+<meta property="og:description" content="Considered clothing, bespoke tailoring and design by JST.">
+<meta property="og:image" content="images/hero.svg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23121826'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='Georgia'>JST</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"JST","description":"Minimalist fashion and design brand","image":"images/hero.svg"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a href="#top" class="logo" aria-label="JST home">JST</a>
+  <nav aria-label="Main">
+    <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+    <ul id="menu">
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact" class="pill">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <h1 class="wordmark" aria-label="JST"><span>J</span><span>S</span><span>T</span></h1>
+  <div class="hero-img"><img src="images/hero.svg" alt="Tailored coat on a hanger against a soft grey studio backdrop" width="400" height="520"></div>
+  <div class="hero-copy">
+    <p>Clothing and design, cut with restraint. Quiet pieces that carry a whole wardrobe.</p>
+    <a class="btn" href="#collection">View the collection</a>
+  </div>
+</section>
+
+<section class="collection" id="collection">
+  <div class="head"><h2>The collection</h2><p>Four pieces, one palette. Made in small runs and designed to last past the season.</p></div>
+  <div class="grid">
+    <figure class="reveal big"><img src="images/c1.svg" alt="Cobalt column dress" loading="lazy"><figcaption><b>Column dress</b><span>Cobalt</span></figcaption></figure>
+    <figure class="reveal"><img src="images/c2.svg" alt="Wide-leg stone trousers" loading="lazy"><figcaption><b>Wide trouser</b><span>Stone</span></figcaption></figure>
+    <figure class="reveal"><img src="images/c3.svg" alt="Oversized white shirt" loading="lazy"><figcaption><b>Poplin shirt</b><span>Ice</span></figcaption></figure>
+    <figure class="reveal wide"><img src="images/c4.svg" alt="Charcoal knit" loading="lazy"><figcaption><b>Merino knit</b><span>Charcoal</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="reveal about-img"><img src="images/about.svg" alt="Structured canvas tote" loading="lazy"></div>
+  <div class="about-text">
+    <h2>Designed slowly, worn for years.</h2>
+    <p>JST is a fashion and design studio built on one idea: fewer, better garments. We draw every pattern ourselves, choose fabrics for how they age, and cut in limited quantities.</p>
+    <p>Our work sits between clothing and design. A coat is a piece of architecture; a shirt is a quiet daily object. We make both with the same care.</p>
+    <dl class="facts"><div><dt>Small runs</dt><dd>Under 100 pieces per style</dd></div><div><dt>Natural fabrics</dt><dd>Wool, cotton, linen</dd></div><div><dt>Made to last</dt><dd>Free repairs, always</dd></div></dl>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="head"><h2>Services</h2><p>Work with us beyond the rack.</p></div>
+  <div class="acc">
+    <details open><summary>Bespoke tailoring</summary><p>Garments cut and fitted to you, with two fittings and a finished piece in about four weeks.</p></details>
+    <details><summary>Capsule design</summary><p>We design a small, cohesive wardrobe around your life, your colors and your budget.</p></details>
+    <details><summary>Personal styling</summary><p>One-to-one sessions to edit what you own and fill the gaps with pieces that work together.</p></details>
+    <details><summary>Custom production</summary><p>Pattern making and small-batch production for brands and teams that need clothing made well.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <h2>Let’s make something.</h2>
+    <p>Message us on Instagram or send a note. We reply within two working days.</p>
+    <a class="handle" href="https://instagram.com/enzomaximejr" target="_blank" rel="noopener">@enzomaximejr</a>
+  </div>
+  <form id="form" novalidate>
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Email<input name="email" type="email" required autocomplete="email"></label>
+    <label>Message<textarea name="msg" rows="4" required></textarea></label>
+    <button class="btn" type="submit">Send message</button>
+    <p class="status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <a href="#top" class="logo">JST</a>
+  <ul><li><a href="#collection">Collection</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul>
+  <p>© <span id="yr">2026</span> JST. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
